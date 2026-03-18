@@ -59,8 +59,6 @@ public class Assembler {
                 else {
                     String address = parser.symbol();
                     numValue = Integer.parseInt(address);
-
-
                 }
                 String binary = String.format("%16s", Integer.toBinaryString(numValue)).replace(' ', '0');
                 writer.println(binary);
@@ -73,7 +71,6 @@ public class Assembler {
                 String binary = "111" + compBits + destBits + jumpBits;
                 writer.println(binary);
             }
-
         }
         writer.close();
     }

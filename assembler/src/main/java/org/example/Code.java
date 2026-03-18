@@ -57,12 +57,6 @@ public class Code {
         jumpTranslations.put("JMP", "111");
     }
 
-    public Code() throws FileNotFoundException {
-
-
-
-    }
-
     static String dest(String mnemonic) {
         return destTranslations.get(mnemonic);
     }
@@ -74,6 +68,4 @@ public class Code {
     static String jump(String mnemonic) {
         return jumpTranslations.get(mnemonic);
     }
-
-
 }
